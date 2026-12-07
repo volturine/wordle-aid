@@ -12,21 +12,21 @@
 		"test": "node --experimental-strip-types --test src/lib/guessBoard.test.ts src/lib/pagination.test.ts src/lib/storage.test.ts src/lib/utils/definitionCache.test.ts"
 	},
 	"dependencies": {
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
-		"@lucide/svelte": "^1.72.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@lucide/svelte": "^1.87.0",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.8",
+		"vite": "^8.4.1",
 		"vite-plugin-pwa": "^2.0.0"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.2.0",
+		"@sveltejs/kit": "^3.4.1",
 		"@sveltejs/load-config": "^0.2.2",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"prettier-plugin-tailwindcss": "^0.8.1",
-		"prettier-plugin-svelte": "^4.1.1",
-		"svelte": "^5.57.3",
-		"svelte-check": "^4.7.8"
+		"prettier-plugin-svelte": "^4.2.0",
+		"svelte": "^5.60.2",
+		"svelte-check": "^4.7.9"
 	},
 	"imports": {
 		"#lib": "./src/lib/index.js",
